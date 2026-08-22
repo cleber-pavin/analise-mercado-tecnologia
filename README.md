@@ -115,6 +115,8 @@ Também ficou claro que desenvolver projetos práticos pode ser uma forma import
 
 A partir da análise, organizei um plano inicial de estudos.
 
+> Esta seção preserva o planejamento criado no início da graduação como registro daquele momento.
+
 ### Etapa 1 — Fundamentos
 
 Foco em:
@@ -145,6 +147,21 @@ Esse planejamento poderá ser atualizado conforme minha evolução durante o cur
 
 ---
 
+## Evolução desde a pesquisa
+
+Este planejamento foi criado no início da graduação e representa o ponto de partida da minha
+formação. Desde então, comecei a aplicar parte desses objetivos em projetos práticos.
+
+Já utilizei Git e GitHub no controle de versão, PostgreSQL e Supabase em banco de dados e React,
+TypeScript e Vite no desenvolvimento de aplicações web. Esses projetos também incluíram testes
+automatizados e publicação de ambientes demonstrativos.
+
+Continuo estudando fundamentos de programação, banco de dados, arquitetura de aplicações, testes e
+segurança. As demais tecnologias identificadas na pesquisa representam referências do mercado, não
+conhecimentos que afirmo dominar.
+
+---
+
 ## O que aprendi
 
 Este projeto me ajudou a entender melhor como observar o mercado antes de definir um caminho profissional.
@@ -166,9 +183,9 @@ A atividade também contribuiu para desenvolver:
 
 ## Próximos passos
 
-Ao longo da graduação, pretendo transformar esse planejamento em prática.
+Ao longo da graduação, pretendo continuar transformando esse planejamento em prática.
 
-Este GitHub será utilizado para registrar essa evolução através de:
+Este GitHub registra essa evolução através de:
 
 - Exercícios de programação
 - Projetos acadêmicos
@@ -176,7 +193,7 @@ Este GitHub será utilizado para registrar essa evolução através de:
 - Estudos de banco de dados
 - Aplicações desenvolvidas durante meu aprendizado
 
-O objetivo é permitir que meu portfólio mostre não apenas o resultado final, mas também minha evolução ao longo da formação.
+O objetivo é permitir que meu portfólio mostre não apenas os resultados, mas também minha evolução ao longo da formação.
 
 ---
 
